@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/71FZAsWvxEzCSba0O">
+  <a href="https://share.google/PsL1FCMhJIh3Uk5l0">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-1A237E?style=for-the-badge&logo=google&labelColor=263238&color=9FA8DA" alt="Open the Guide" />
   </a>
 </div>
@@ -90,7 +90,7 @@ Most diagram tools ship a bloated editor. **This guide walks you through a fast 
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/71FZAsWvxEzCSba0O">
+  <a href="https://share.google/PsL1FCMhJIh3Uk5l0">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-1A237E?style=for-the-badge&logo=google&labelColor=263238&color=9FA8DA" alt="Start the Guide" />
   </a>
 </div>
@@ -240,7 +240,7 @@ Yes — starts from setup.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/71FZAsWvxEzCSba0O">
+  <a href="https://share.google/PsL1FCMhJIh3Uk5l0">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-1A237E?style=for-the-badge&logo=google&labelColor=263238&color=9FA8DA" alt="Open the Guide" />
   </a>
 </div>
